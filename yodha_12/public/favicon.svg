@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" fill="none">
+  <defs>
+    <linearGradient id="blueGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#126BFF" />
+      <stop offset="100%" stop-color="#21C8E8" />
+    </linearGradient>
+    <linearGradient id="pulseGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FF2A6D" />
+      <stop offset="100%" stop-color="#FF5E62" />
+    </linearGradient>
+  </defs>
+  <!-- Background Shield or Circle -->
+  <rect width="100" height="100" rx="24" fill="#071426" />
+  <rect x="2" y="2" width="96" height="96" rx="22" stroke="url(#blueGrad)" stroke-width="2" stroke-opacity="0.4" />
+  <!-- Stethoscope / Emblem Loop -->
+  <path d="M 68 32 C 68 22, 44 20, 44 34 C 44 48, 70 52, 70 68 C 70 82, 42 84, 42 70" 
+        stroke="#E0F9FF" stroke-width="6" stroke-linecap="round" fill="none" opacity="0.9" />
+  <!-- Pulse Waveform in Vibrant Rose/Pink from brand image -->
+  <path d="M 20 50 L 32 50 L 38 34 L 46 72 L 56 22 L 64 60 L 72 48 L 84 48" 
+        stroke="url(#pulseGrad)" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round" />
+</svg>

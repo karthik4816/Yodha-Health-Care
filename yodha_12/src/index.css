@@ -1,0 +1,112 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --bg-main: #071426;
+    --text-primary: #F5F8FF;
+  }
+  
+  html {
+    scroll-behavior: smooth;
+  }
+  
+  body {
+    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    background-color: #030A14;
+    color: #F5F8FF;
+  }
+
+  /* Custom luxury scrollbar */
+  ::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+  }
+  ::-webkit-scrollbar-track {
+    background: #071426;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: #173D6B;
+    border-radius: 9999px;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: #126BFF;
+  }
+}
+
+@layer utilities {
+  .glass-card {
+    background: rgba(11, 31, 56, 0.65);
+    backdrop-filter: blur(16px);
+    -webkit-backdrop-filter: blur(16px);
+    border: 1px solid rgba(33, 200, 232, 0.12);
+  }
+
+  .glass-card-hover {
+    transition: all 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+  }
+  .glass-card-hover:hover {
+    background: rgba(14, 36, 66, 0.85);
+    border-color: rgba(33, 200, 232, 0.35);
+    box-shadow: 0 12px 35px -10px rgba(18, 107, 255, 0.25);
+    transform: translateY(-3px);
+  }
+
+  .glass-nav {
+    background: rgba(7, 20, 38, 0.82);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    border-bottom: 1px solid rgba(33, 200, 232, 0.1);
+  }
+
+  .glow-text-cyan {
+    text-shadow: 0 0 16px rgba(33, 200, 232, 0.5);
+  }
+
+  .glow-border-cyan {
+    box-shadow: 0 0 20px -2px rgba(33, 200, 232, 0.28);
+  }
+
+  .glow-border-blue {
+    box-shadow: 0 0 25px -2px rgba(18, 107, 255, 0.35);
+  }
+
+  .text-gradient-cyan {
+    background: linear-gradient(135deg, #FFFFFF 20%, #21C8E8 80%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+
+  .text-gradient-gold {
+    background: linear-gradient(135deg, #FFFFFF 15%, #F5E7C8 60%, #D6B36A 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+
+  .text-gradient-primary {
+    background: linear-gradient(135deg, #FFFFFF 0%, #B2D7FF 50%, #21C8E8 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+}
+
+/* Print Styles for Appointment Slips / Medical Records */
+@media print {
+  body {
+    background: #ffffff !important;
+    color: #111827 !important;
+  }
+  .no-print {
+    display: none !important;
+  }
+  .print-only {
+    display: block !important;
+  }
+  .print-receipt {
+    box-shadow: none !important;
+    border: 1px solid #e5e7eb !important;
+    background: #ffffff !important;
+    color: #111827 !important;
+  }
+}
