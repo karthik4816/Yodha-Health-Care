@@ -13,6 +13,3 @@ A web-based hospital appointment and medical management system developed as a mi
 - TypeScript
 - Vite
 - Tailwind CSS
-
-## Author
-Karthik
